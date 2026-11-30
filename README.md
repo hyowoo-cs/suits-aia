@@ -17,7 +17,7 @@ Prototype code I wrote for the **Columbia Space Initiative NASA SUITS team (AI A
 
 ```bash
 pip install -r requirements.txt
-python examples/sample_queries.py
+python -m examples.sample_queries
 ```
 
 ## Next steps
