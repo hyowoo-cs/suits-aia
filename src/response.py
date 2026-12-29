@@ -1,17 +1,16 @@
-"""Response formatting for AR display."""
+"""Format assistant responses for an AR overlay."""
 
 from typing import Dict
 
+COLORS = {"high": "#FF4444", "medium": "#FFAA00", "low": "#44FF44"}
+
+
 def format_for_ar(response: Dict) -> Dict:
-    """Format AIA response for AR headset overlay."""
+    priority = response["priority"]
     return {
-        "primary_text": response.get("text", ""),
-        "priority": response.get("priority", "low"),
-        "display_mode": response.get("display", "general"),
-        "duration_ms": 5000 if response.get("priority") == "high" else 3000,
-        "color": {
-            "high": "#FF4444",
-            "medium": "#FFAA00",
-            "low": "#44FF44"
-        }.get(response.get("priority", "low"), "#FFFFFF")
+        "primary_text": response["text"],
+        "priority": priority,
+        "display_mode": response["query_type"],
+        "duration_ms": 5000 if priority == "high" else 3000,
+        "color": COLORS[priority],
     }
