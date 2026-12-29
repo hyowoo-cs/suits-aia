@@ -2,9 +2,9 @@
 
 [![CI](https://github.com/hyowoo-cs/suits-aia/actions/workflows/ci.yml/badge.svg)](https://github.com/hyowoo-cs/suits-aia/actions/workflows/ci.yml)
 
-Prototype code I wrote for the **Columbia Space Initiative NASA SUITS team (AI Assistant subteam)**. NASA SUITS challenges student teams to build augmented-reality spacesuit interfaces; this prototype explores an assistant that answers astronaut questions during an EVA using the current mission context, with short, low-cognitive-load responses.
+Prototype for the **Columbia Space Initiative NASA SUITS team (AI Assistant subteam)**. NASA SUITS challenges student teams to build augmented-reality spacesuit interfaces; this prototype explores an assistant that answers astronaut questions during an EVA using the current mission context, with short, low-cognitive-load responses.
 
-> This repository holds my own contributions. The team's full AR application is maintained separately.
+> This is a separate repository. The team maintains the full AR application elsewhere.
 
 ## What it does
 
@@ -41,5 +41,3 @@ python -m pytest -q
 
 - Connect to live telemetry from the SUITS Telemetry Stream Server (TSS)
 - Hand responses to the team's Unity / MRTK AR interface
-
-Developed with help from AI coding tools.
