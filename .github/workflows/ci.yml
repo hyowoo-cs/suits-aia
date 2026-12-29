@@ -16,3 +16,5 @@ jobs:
         run: pip install -r requirements.txt
       - name: Run example queries
         run: python -m examples.sample_queries
+      - name: Run tests
+        run: python -m pytest -q
